@@ -56,6 +56,23 @@ layout: default
       {% include latest_posts.liquid %}
     {% endif %}
 
+    {% assign featured_project = page.featured_project %}
+    {% if featured_project %}
+      <section class="featured-project" aria-labelledby="featured-project-title">
+        <a class="featured-project__logo" href="{{ featured_project.url | escape }}" aria-label="Explore {{ featured_project.title | escape }}">
+          <img src="{{ featured_project.logo | relative_url }}" width="128" height="128" alt="">
+        </a>
+        <div>
+          <h2 id="featured-project-title">{{ featured_project.title | escape }}</h2>
+          <p>{{ featured_project.description | escape }}</p>
+          <a href="{{ featured_project.url | escape }}">
+            {{- featured_project.link_text | escape }}
+            <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+    {% endif %}
+
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <h2>

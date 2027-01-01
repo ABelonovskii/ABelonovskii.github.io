@@ -16,6 +16,16 @@ profile:
     -->
     <p><img src="/assets/img/location.png" alt="Location" style="width: 12px; height: 15px;"> Germany </p>
 
+featured_project:
+  title: P³ Predictive Physics Platform
+  description: >-
+    I built P³ to help researchers turn simulation results and experimental measurements into predictive tools.
+    It brings COMSOL Multiphysics simulations, data analysis, and local PyTorch training into one workflow,
+    with export to Windows apps or DLLs.
+  url: https://p3predict.com/
+  logo: /assets/img/p3-logo.png
+  link_text: Explore P³ and try the public beta
+
 news: false # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
